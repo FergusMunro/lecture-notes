@@ -1,0 +1,44 @@
+\section{Basic Construction}
+
+\subsection{Categories}
+
+\begin{definition}
+    A category $\bf{C}$ comprises
+    \begin{itemize}
+        \item a collection of objects
+        \item a collection of arrows (or morphisms) with a starting and ending object
+        \item a composition operator on a pair of arrows, $f$ and $g$, that creates a composite arrow $g \circ f$, where composition is associative
+            \[h \circ (g \circ f) = (h \circ g) \circ f.\]
+        \item an identity arrow for each object, such that for any arrow $f: A \rightarrow B$
+            \[id_B \circ f = f \text{ and } f \circ id_A = f.\]
+    \end{itemize}
+
+\end{definition}
+
+\begin{example}
+    For any category $\bf{C}$, the dual category $\bf{C}^{op}$ has the same collection of objects with reversed arrows. That is, if $f: A \rightarrow B$ is an arrow in $\bf{C}$, then $f: B \rightarrow A$ is in $\bf{C}^{op}$.
+
+    Any statement $S$ about a category can be transformed into a dual statement $S^{op}$ by swapping the words domain and codomain and $f \circ g$ with $g \circ f$. If $S$ is true in any category $\bf{C}$, then $S^{op}$ is true in $\bf{C}^{op}$, but as $\bf{C}^{op}$ is a category in its own right, $S^{op}$ is true in any category $\bf{C}$ also.
+
+\end{example}
+
+\begin{definition}
+    A category $\bf{B}$ is a subcategory of $\bf{C}$ if
+    \begin{itemize}
+        \item each object of $B$ is an object of $C$
+        \item for any pair of objects in $\bf{B}$, the collection of arrows between them is a subset of the collection of arrows between them in $\bf{C}$
+        \item composite and itentity arrows are the same in $\bf{B}$ and $\bf{C}$
+    \end{itemize}
+\end{definition}
+
+\section{Diagrams}
+A diagram is something i don't know how to draw in Latex.
+
+\begin{definition}
+    A diagram in a category $\bf{C}$ is said to commute if all paths between two vertices are equal. That is, all arrows in the diagram between some pair of objects are equivalent.
+\end{definition}
+
+\section{Monomorphisms, Epimorphisms and Isomorphisms}
+
+
+

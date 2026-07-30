@@ -61,13 +61,14 @@ An inner product space comes with an inner product already defined, denoted $\la
     \end{align*}
     Thus $\lambda = \frac{\langle v, w \rangle}{ \norm{v}^2}$. Then using the positive definite property gives
     \begin{align*}
-      0 \leq \norm{u}^2 &= \langle w - \lambda v, u \rangle \\
-                        &= \langle w, u \rangle - \lambda \langle v, u \rangle \\
-                        &= \langle w, w - \lambda v \rangle \\
-                        &= \norm{w}^2 - \lambda \langle w, v \rangle \\
+      0 \leq \norm{u}^2 &= \langle u, w - \lambda v \rangle \\
+                        &= \langle u, w \rangle - \lambda \langle u, v \rangle \\
+                        &= \langle w - \lambda v, w \rangle + 0 \\
+                        &= \langle w, w \rangle - \bar{\lambda} \langle v, w \rangle \\
+                        &= \norm{w}^2 - \frac{\overline{\langle v,w \rangle} \langle v, w \rangle}{ \norm{v}^2} \\
                         &= \norm{w}^2 - \frac{ \langle v, w \rangle \langle w, v \rangle}{ \norm{v}^2} \\
-                      |\langle v, w \rangle|^2  &\leq \norm{v}^2 \norm{w}^2
     \end{align*}
+    thus \[|\langle v, w \rangle|^2  \leq \norm{v}^2 \norm{w}^2\]
     and we can take the square root for the final result. Then if there is equality, $\norm{u}^2 = 0$ so $w = \lambda v$ thus they are dependent.
 \end{proof}
 

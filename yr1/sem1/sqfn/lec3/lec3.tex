@@ -1,0 +1,94 @@
+\documentclass{article}
+
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+
+\title{Axiom's of Numbers}
+\author{Fergus Munro}
+
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}{Example}[section]
+
+\theoremstyle{plain}
+\newtheorem*{theorem}{Theorem}
+
+\begin{document}
+    \maketitle
+    \section{Natural Numbers}
+
+    \begin{definition}
+        The natural numbers are defined by five axioms.
+
+        \begin{enumerate}
+            \item $1 \in \mathbb{N}$
+            \item Every natural number has a sucessor $S(n) \in \mathbb{N}$
+            \item The number $1$ is not the successor of any natural number. $\forall n \in \mathbb{N}$, $S(n) \not = 1$.
+            \item The successor function is injective
+                \[\forall m,n \in \mathbb{N}, S(m) = S(n) \Rightarrow m = n.\]
+            \item Let $A \subseteq \mathbb{N}$ be any subset such that $1 \in A$ and $\forall n \in \mathbb{N}$, $n \in A \Rightarrow S(n) \in A$.
+
+                Then $A = \mathbb{N}$.
+
+        \end{enumerate}
+    \end{definition}
+
+    The last axiom can be used to prove that proof by induction works, as for a statement $P(n)$, if $P(1)$, and $P(n) \Rightarrow P(S(n))$, then $P(n)$ is true for all $\mathbb{N}$.
+
+    Addition can be reconstructed from these axioms as well.
+    \[n + 1 = S(n), \quad \quad n + S(m) = S(n+m).\]
+
+    \begin{example}
+        \[2 + 3 = 5.\]
+        \begin{proof}
+            We start with $2 + 1 = S(2)$.
+
+            \[2 + 1 = 3.\]
+            \[2 + S(1) = S(3).\]
+            \[2 + 2 = 4.\]
+            \[2 + S(2) = S(4).\]
+            \[2 + 3 = 5.\]
+        \end{proof}
+    \end{example}
+
+    \begin{definition}[Field axioms]
+
+        The set $\mathbb{R}$ of real numbers are equipped with two binary operations, addition and multiplication, with the following properties.
+
+        \begin{enumerate}
+            \item $\forall a,b,c \in \mathbb{R} \quad : \quad a + (b + c) = (a + b) + c.$
+            \item $\forall a,b \in \mathbb{R} \quad : \quad a + b = b + a.$
+            \item $\exists 0 \in \mathbb{R} \quad : \quad \forall a \in \mathbb{R}, \; a + 0 = a = 0 + a.$
+            \item $\forall a \in \mathbb{R} \; \exists b \in \mathbb{R} \quad : \quad a + b = 0.$
+            \item $\forall a,b,c \in \mathbb{R} \quad : \quad a(bc) = (ab)c.$
+            \item $\forall a,b \in \mathbb{R} \quad : \quad ab = ba.$
+            \item $\exists 1 \in \mathbb{R}, \; 1 \neq 0 \quad : \quad \forall a \in \mathbb{R}, \; a \cdot 1 = a = 1 \cdot a.$
+            \item $\forall a \in \mathbb{R}, \; a \neq 0 \quad \exists b \in \mathbb{R} \quad : \quad a \cdot b = 1 = b \cdot a.$
+            \item $\forall a,b,c \in \mathbb{R} \quad : \quad a(b + c) = ab + ac.$
+                \end{enumerate}
+        
+    \end{definition}
+
+    \begin{definition}[Order axioms]
+        The real numbers are ordered by size. This is indicated by inequalities, which have the following axioms.
+        
+        \begin{enumerate}
+            \item $\forall a,b \in \mathbb{R} \quad : \quad a \leq b \; \lor \; b \leq a.$
+            \item $\forall a,b \in \mathbb{R} \quad : \quad (a \leq b \; \land \; b \leq a) \; \Rightarrow \; a = b.$
+            \item $\forall a,b,c \in \mathbb{R} \quad : \quad (a \leq b \; \land \; b \leq c) \; \Rightarrow \; a \leq c.$
+            \item $\forall a,b,c \in \mathbb{R} \quad : \quad a \leq b \; \Rightarrow \; a + c \leq b + c.$
+            \item $\forall a,b,c \in \mathbb{R} \quad : \quad (a \leq b \; \land \; c \geq 0) \; \Rightarrow \; ac \leq bc.$
+        \end{enumerate}
+    \end{definition}
+
+    \begin{theorem}[Triangle inequality]
+
+        For all $x, y \in \mathbb{R}$
+
+        \[|a + y| \leq |x| + |y|\]
+        
+    \end{theorem}
+
+\end{document}

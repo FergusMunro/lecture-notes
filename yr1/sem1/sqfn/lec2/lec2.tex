@@ -1,0 +1,44 @@
+\documentclass{article}
+
+\usepackage{amsthm}
+\usepackage{amsmath}
+\usepackage{amsfonts}
+
+\renewcommand\qedsymbol{QED}
+
+\title{Propositional Logic}
+\author{Fergus Munro}
+
+
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}{Example}[section]
+
+\theoremstyle{plain}
+\newtheorem*{theorem}{Theorem}
+
+\begin{document}
+    \maketitle
+
+    \subsection{Implication}
+
+    P implies Q: $P \Rightarrow Q$
+    
+    \noindent This means that if P is true, then Q is also true. Q can be true without P being true.
+
+    \subsection{Contrapositive}
+
+    The contrapositive of $P \Rightarrow Q$ is $\neg Q \Rightarrow \neg P$. These statements are equivilant in truth value.
+
+    \subsection{Converse}
+
+    The converse of a statement is the opposite. The converse of $P \Rightarrow Q$ is $Q \Rightarrow P$.
+
+    \subsection{Equivilance}
+
+    P is equivilant to Q when $P \Rightarrow Q$ and $Q \Rightarrow P$.
+
+
+
+    
+\end{document}

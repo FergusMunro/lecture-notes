@@ -1,0 +1,35 @@
+\section{Initial and Terminal Objects}
+
+\begin{definition}
+    An object $0$ is called an initial object if, for every $A$, there is exactly one arrow from $0$ to $A$.
+
+    An object $1$ is called a terminal or final object if, for every object $A$, there is exactly one arrow from $A$ to $1$.
+\end{definition}
+
+\section{Products}
+
+\begin{definition}
+    A product of two objects $A$ and $B$ is an object $A \times B$, together with two projection arrows $\pi_1 : A \times B \rightarrow A$ and $\pi_2 : A \times B \rightarrow B$, such that for any object $C$ and a pair of arrows $f : C \rightarrow A$ and $g : C \rightarrow B$ there is exactly one mediating arrow $\langle f, g \rangle : C \rightarrow A \times B$ making the diagram commute although I can't draw it.
+\end{definition}
+
+\begin{prop}
+    If any two objects are a product of $A$ and $B$, then they are isomorphic. Simmilarly, if there is an isomorphism between an object $C$ and $A \times B$, then $C$ is also a product of $A$ and $B$.
+
+\end{prop}
+
+\begin{definition}
+    If $A \times C$ and $B \times D$ are product objects, then for any pair of arrows $f : A \rightarrow B$ and $g : C \rightarrow D$, the product map $f \times g: A\times C \rightarrow B \times D$ is the arrow $\langle f \circ \pi_1, g \circ \pi_2 \rangle$.
+
+    
+
+    
+    
+        
+    
+\end{definition}
+
+The dual notion to product, coproduct, corresponds to the set-theoretic disjoint union and is a product with the arrows reversed.
+
+
+
+

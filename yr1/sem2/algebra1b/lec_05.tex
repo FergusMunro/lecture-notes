@@ -66,14 +66,8 @@ write $A = (\underline{c}_1, ..., \underline{c}_n) \quad \underline{c}_j = col_j
       \sigma(i) & k = j\\
       \sigma(j) & k = i\\
       \end{array} \right..\]
-      Finally
-      \begin{align*}
-        \det(\underline{c}_1,...,\underline{c}_n) &= \sum_{\sigma \in A_n} a_{\sigma(1) 1} ... - \sum_{\sigma \in A_n} a_{\tau(1) 1} ... a_{\tau(i) i} ... a_{\tau(j) j} ... \\
-       &= \sum_{\sigma \in A_n} a_{\sigma(1) 1} ... a_- \sum_{\sigma \in A_n} a_{\sigma(1) 1} ... a_{\sigma (j) i} ... a_{\sigma (i) j} ...\\
-         &=  \sum_{\sigma \in A_n} a_{\sigma(1) 1} ... a_- \sum_{\sigma \in A_n} a_{\sigma(1) 1} ... a_{\sigma (j) i} ... a_{\sigma (i) i} ...\\
-         &= 0
-      .\end{align*}
-  \end{itemize}  
+      Then since swapping $i, j$ has no effect on the determinant, every even permutation has a corresponding odd permutation with opposite sign and the same expansion, thus the determinant equals $0$.
+    \end{itemize}  
 \end{proof}
 
 \begin{corollary}
@@ -154,7 +148,5 @@ Fix $n > 0$, and let $I := I_n \in M_n(\mathbb{F})$, the identity matrix.
     
 \end{theorem}
 \begin{proof}
-    Consider $D : M_n(\mathbb{F}) \rightarrow \mathbb{F}, D: B \mapsto \det(AB)$. If $D$ is alternating and multilinear then $D = D(I) \det B = \det A \det B$. Because $B$ could be split into $\lambda B' + \mu B''$ which are identical except for a single column, 
-    \[\det(\lambda AB' + \mu AB'') = \lambda \det AB' + \mu \det AB''.\]
-    so $D$ is multilinear, and if two columns of $B$ were equal, the columns of $AB$ would also be equal thus $D(B) = 0$ so it is alternating.
+Consider $D : M_n(\mathbb{F}) \rightarrow \mathbb{F}, D: B \mapsto \det(AB)$. $D(c_1,...,c_n) = \det (Ac_1,...,Ac_n)$ so $D$ is multilinear and alternating, thus \[D(B) = D(I) \det B = \det A \det B.\]
 \end{proof}

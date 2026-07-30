@@ -1,0 +1,121 @@
+\documentclass{article}
+
+\usepackage{amsfonts}
+
+
+\begin{document}
+Lecture 1 - Sequences and Functions
+
+\section{Why do Sequences matter?}
+
+Roughly, a sequence is a list of numbers.
+For example, $(0,12,46,0.5, \pi, 51,...)$
+They are useful for understanding algorithms, such as Newton's Algorithm, or to calculate probabilities.
+For example, imagine choosing a ball, a red ball wins the game and a green ball adds another green ball. Therefore, the probability of winning goes as follows: \[
+\frac{1}{2} + \frac{1}{2} * \frac{1}{3} + \frac{1}{2} * \frac{2}{3} * \frac{1}{4} + ... = \frac{1}{2} + \frac{1}{2*3} + \frac{1}{3*4} + ... + \frac{1}{n(n+1)} + ...
+.\]
+
+\section{Why do functions matter}
+Roughly, a fucntion is a rule that dertermines how one quantity depends on another.
+
+1)They are helpful to solve equations such as $x^5 - 3x^2 + 8x = 13$.
+
+2) They can be useful for optimisation, such as finding the maximum height of a thrown ball.
+
+3) They can help solve differential equations.
+
+\section{Notation \& Concepts of logic}
+
+\subsection{Notation}
+
+\subsubsection{Sets}
+Definition: A set is a collection of distinct objects.
+These objects are called elements.
+
+$\{ 1,2,3\} = \{2,3,1\} = \{3,2,1\}$
+
+- $\phi$ - Empty set
+
+- $\mathbb{N} = \{1,2,3...\}$ - Natural Numbers
+
+- $\mathbb{Z} = \{.., -2,-1,-,1,2\}$ - Integers
+
+- $\mathbb{N}_0 = \{0,1,2,...\}$ - non-negative integers
+
+- $\mathbb{Q} = \{ \frac{p}{q} :  p \in Z $ and $ q \in N \}$ - rational numbers
+
+- $\mathbb{R}$ - Real numbers 
+
+- $\mathbb{C}$ - Complex Numbers - not discussed
+
+
+
+
+$x \in A$ means $x$ is an element of A.
+
+$x \not\in A$ means that $x$ is not an element of A
+
+$x \subset B$ means x is a subset of B, that is every element of A is also an element of B.
+
+For example, $\mathbb{N} \subset \mathbb{N}_0$
+
+If S is a set and $s \in S$, then $\{s\}\subset S$
+
+Let A and B be two sets. 
+
+$A \cap B$ represents the intersection of A and B.
+
+$A \cup B$ is the union of A and B.
+
+$A \backslash B$ is the difference of A and B, meaning all elements in A but not B.
+
+For example, $\mathbb{N} = \mathbb{N}_0 \cup \{0\}$.
+\[
+    \mathbb{R} * \mathbb{R} = \{ (x, y) : x \in \mathbb{R} and y \in \mathbb{R}\}
+.\]
+
+\subsubsection{Quantifiers}
+
+- $\forall$ means for all
+
+- $\exists$ means there exists
+
+Ex. $\forall$  $\mathbb{R} : x^2>= 0$ means for all real numbers x the inequality $x^2>=0$ is true.
+
+Ex. $\exists    x \in \mathbb{R} : x >= 0$, means that there exists a real number x such that $x >= 0$
+
+\subsection{Logical Statements}
+
+Def: A logical statement is a sentence that is either true or false. Ex. 
+
+- '7 is an odd integer' is a true statement
+
+- '2 $<$ 7' is a true statement
+
+- `All integers are odd` is a false statement
+
+- `Welcome to the University of Bath` is not a statement.
+
+A statement may depend on a variable, $P(n)$.
+
+Ex. $P(n) : $ n is even
+
+Def: 2 statements are equivilant when they have the same truth value.
+
+\subsection{Compound statements}
+
+Let P and Q be two statements.
+
+P and Q can be written as $P \wedge Q$ and is true when both are true.
+
+P or Q can be written as $P \vee Q$ and is true when either P or Q are true.
+
+Not P can be written as $\neg P$ and is true when P is false, and false when P is true.
+
+Proposition: De Morgan's Law. Let P and Q be two statements.
+
+$\neg(P \vee Q) \equiv (\neg P) \wedge (\neg Q)$
+
+
+
+\end{document}

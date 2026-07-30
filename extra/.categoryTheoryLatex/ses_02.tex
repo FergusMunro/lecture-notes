@@ -1,0 +1,25 @@
+\begin{definition}
+    An arrow $f: B \rightarrow C$ in a category $\bf{C}$ is a monomorphism if, for any pair of arrows in $\bf{C}$ defined $g: A \rightarrow B$ and $h : A \rightarrow B$, then 
+    \[f \circ g = f \circ h \implies g = h.\]
+\end{definition}
+
+\begin{definition}
+    An arrow $f : A \rightarrow B$ is an epimorphism if, for any par of arrows $g:B \rightarrow C$ and $h: B \rightarrow C$, then
+    \[g \circ f = h \circ f \implies g = h.\]
+\end{definition}
+
+\begin{remark}
+    In $\bf{Set}$, monomorphisms are injective functions, and epimorphisms are surjective functions. However, in other categories this is not necessarily true.
+\end{remark}
+
+\begin{definition}
+    An arrow $f: A \rightarrow B$ is an isomorphism if it has an inverse $f^{-1} : B \rightarrow A$ such that
+    \[f \circ f^{-1} = id_B \quad \text{ and } \quad f^{-1} \circ f = id_A.\]
+
+    The objects $A$ and $B$ are said to be isomorphic if there is an isomorphism between them.
+\end{definition}
+
+\begin{definition}
+    Two objects that are isomorphic are said to be identical up to ismorphism or within an isomorphism. If an object $A$ has a property $P$, then that property is said to be unique up to isomorphism if every object satisfying $P$ is isomorphic to $A$.
+\end{definition}
+
